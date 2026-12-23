@@ -1,5 +1,5 @@
 {
-  "spider": "./spider/spider.jar;md5;c51dbdf42ee1b0f8937837e14cee3f1e",
+  "spider": "./spider/spider.jar;md5;b83863fd944667b82abb5bdf66009770",
   "proxy": [
     {
       "name": "局域网代理",
@@ -46,7 +46,7 @@
         ".*\\.imgxzp\\.com"
       ],
       "urls": [
-        "http://192.168.1.6:7890"
+        "http://192.168.1.71:17890"
       ]
     }
   ],
@@ -267,6 +267,7 @@
         "mode": "videos",
         "siteUrl": "https://www.av01.media",
         "lang": "cn",
+        "ghProxy": "https://gh-proxy.com/",
         "maxDynamicClasses": 40
       }
     },
@@ -287,6 +288,7 @@
         "mode": "actresses",
         "siteUrl": "https://www.av01.media",
         "lang": "cn",
+        "ghProxy": "https://gh-proxy.com/",
         "maxDynamicClasses": 100
       }
     },
@@ -307,6 +309,7 @@
         "mode": "makers",
         "siteUrl": "https://www.av01.media",
         "lang": "cn",
+        "ghProxy": "https://gh-proxy.com/",
         "maxDynamicClasses": 50
       }
     },
