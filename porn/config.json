@@ -1,5 +1,5 @@
 {
-  "spider": "./spider/spider.jar;md5;b83863fd944667b82abb5bdf66009770",
+  "spider": "./spider/spider.jar;md5;8c8049785cbe956182521b25647d1947",
   "proxy": [
     {
       "name": "局域网代理",
@@ -46,7 +46,7 @@
         ".*\\.imgxzp\\.com"
       ],
       "urls": [
-        "http://192.168.1.71:17890"
+        "http://192.168.1.6:7890"
       ]
     }
   ],
