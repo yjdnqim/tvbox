@@ -1,0 +1,426 @@
+{
+  "spider": "./spider/spider.jar;md5;c51dbdf42ee1b0f8937837e14cee3f1e",
+  "proxy": [
+    {
+      "name": "局域网代理",
+      "hosts": [
+        "pornhub.com",
+        "phncdn.com",
+        "phprcdn.com",
+        ".*\\.pornhub\\.com",
+        ".*\\.phncdn\\.com",
+        ".*\\.phprcdn\\.com",
+        "missav.live",
+        "missav.ws",
+        "missav.ai",
+        "surrit.com",
+        "fourhoi.com",
+        "sixyik.com",
+        ".*\\.missav\\.live",
+        ".*\\.missav\\.ws",
+        ".*\\.missav\\.ai",
+        ".*\\.surrit\\.com",
+        ".*\\.fourhoi\\.com",
+        ".*\\.sixyik\\.com",
+        "av01.media",
+        "iw01.xyz",
+        "av01.tv",
+        "streamcdn.net",
+        "51cg1.com",
+        "chigua.com",
+        "avbebe.com",
+        "52cute.com",
+        "5lxtv.com",
+        "avtube.xyz",
+        "imgxzp.com",
+        ".*\\.av01\\.media",
+        ".*\\.iw01\\.xyz",
+        ".*\\.av01\\.tv",
+        ".*\\.streamcdn\\.net",
+        ".*\\.51cg1\\.com",
+        ".*\\.chigua\\.com",
+        ".*\\.avbebe\\.com",
+        ".*\\.52cute\\.com",
+        ".*\\.5lxtv\\.com",
+        ".*\\.avtube\\.xyz",
+        ".*\\.imgxzp\\.com"
+      ],
+      "urls": [
+        "http://192.168.1.6:7890"
+      ]
+    }
+  ],
+  "headers": [
+    {
+      "host": "phncdn.com",
+      "header": {
+        "Referer": "https://cn.pornhub.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "phprcdn.com",
+      "header": {
+        "Referer": "https://cn.pornhub.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "fourhoi.com",
+      "header": {
+        "Referer": "https://missav.live/",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 12; Android TV) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+      }
+    },
+    {
+      "host": "d.surrit.com",
+      "header": {
+        "Referer": "https://missav.live/",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 12; Android TV) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+      }
+    },
+    {
+      "host": "sixyik.com",
+      "header": {
+        "Referer": "https://missav.live/",
+        "User-Agent": "Mozilla/5.0 (Linux; Android 12; Android TV) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+      }
+    },
+    {
+      "host": "iw01.xyz",
+      "header": {
+        "Referer": "https://www.av01.media/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "av01.tv",
+      "header": {
+        "Referer": "https://www.av01.media/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "avbebe.com",
+      "header": {
+        "Referer": "https://avbebe.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "52cute.com",
+      "header": {
+        "Referer": "https://avbebe.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "5lxtv.com",
+      "header": {
+        "Referer": "https://5lxtv.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "host": "avtube.xyz",
+      "header": {
+        "Referer": "https://5lxtv.com/",
+        "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "sites": [
+    {
+      "key": "ph_videos",
+      "name": "PH · 主站视频",
+      "type": 3,
+      "api": "csp_PH",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "videos",
+        "siteUrl": "https://cn.pornhub.com",
+        "maxDynamicClasses": 45,
+        "timeout": 15000
+      }
+    },
+    {
+      "key": "ph_channels",
+      "name": "PH · 热门频道",
+      "type": 3,
+      "api": "csp_PH",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "channels",
+        "siteUrl": "https://cn.pornhub.com",
+        "maxDynamicClasses": 40,
+        "timeout": 15000
+      }
+    },
+    {
+      "key": "ph_performers",
+      "name": "PH · 明星模特",
+      "type": 3,
+      "api": "csp_PH",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "performers",
+        "siteUrl": "https://cn.pornhub.com",
+        "maxDynamicClasses": 40,
+        "timeout": 15000
+      }
+    },
+    {
+      "key": "missav_videos",
+      "name": "MissAV · 精选分类",
+      "type": 3,
+      "api": "csp_MissAV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "videos",
+        "siteUrl": "https://missav.live",
+        "cookie": "",
+        "maxDynamicClasses": 40
+      }
+    },
+    {
+      "key": "missav_actresses",
+      "name": "MissAV · 热门女优",
+      "type": 3,
+      "api": "csp_MissAV",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "actresses",
+        "siteUrl": "https://missav.live",
+        "cookie": "",
+        "maxDynamicClasses": 100
+      }
+    },
+    {
+      "key": "missav_taxonomy",
+      "name": "MissAV · 主题片商",
+      "type": 3,
+      "api": "csp_MissAV",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "taxonomy",
+        "siteUrl": "https://missav.live",
+        "cookie": "",
+        "maxDynamicClasses": 40
+      }
+    },
+    {
+      "key": "av01_videos",
+      "name": "AV01 · 精选分类",
+      "type": 3,
+      "api": "csp_AV01",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "videos",
+        "siteUrl": "https://www.av01.media",
+        "lang": "cn",
+        "maxDynamicClasses": 40
+      }
+    },
+    {
+      "key": "av01_actresses",
+      "name": "AV01 · 热门女优",
+      "type": 3,
+      "api": "csp_AV01",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "actresses",
+        "siteUrl": "https://www.av01.media",
+        "lang": "cn",
+        "maxDynamicClasses": 100
+      }
+    },
+    {
+      "key": "av01_makers",
+      "name": "AV01 · 热门片商",
+      "type": 3,
+      "api": "csp_AV01",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "makers",
+        "siteUrl": "https://www.av01.media",
+        "lang": "cn",
+        "maxDynamicClasses": 50
+      }
+    },
+    {
+      "key": "chigua51",
+      "name": "51吃瓜 · 全站",
+      "type": 3,
+      "api": "csp_Chigua51",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "siteUrl": "https://51cg1.com/",
+        "imageKey": "f5d965df75336270",
+        "imageIv": "97b60394abc2fbe1"
+      }
+    },
+    {
+      "key": "avbebe_videos",
+      "name": "AVBebe · 精选分类",
+      "type": 3,
+      "api": "csp_AVBebe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "videos",
+        "siteUrl": "https://avbebe.com"
+      }
+    },
+    {
+      "key": "avbebe_tags",
+      "name": "AVBebe · 热门标签",
+      "type": 3,
+      "api": "csp_AVBebe",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "tags",
+        "siteUrl": "https://avbebe.com",
+        "maxDynamicClasses": 40
+      }
+    },
+    {
+      "key": "tv5lx_videos",
+      "name": "5LXTV · 精选频道",
+      "type": 3,
+      "api": "csp_Tv5lx",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "videos",
+        "siteUrl": "https://5lxtv.com"
+      }
+    },
+    {
+      "key": "tv5lx_actors",
+      "name": "5LXTV · 热门女优",
+      "type": 3,
+      "api": "csp_Tv5lx",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "actors",
+        "siteUrl": "https://5lxtv.com",
+        "maxDynamicClasses": 60
+      }
+    },
+    {
+      "key": "tv5lx_tags",
+      "name": "5LXTV · 热门标签",
+      "type": 3,
+      "api": "csp_Tv5lx",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 1.77
+      },
+      "ext": {
+        "mode": "tags",
+        "siteUrl": "https://5lxtv.com",
+        "maxDynamicClasses": 50
+      }
+    }
+  ]
+}
