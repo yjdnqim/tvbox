@@ -1,0 +1,42 @@
+# macOS / Windows / Linux OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Java / Android build outputs (keep spider/spider.jar tracked)
+**/java_spider/build/
+*.class
+*.dex
+*.apk
+*.ap_
+*.aar
+.gradle/
+local.properties
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Agent / tooling runtime files
+**/.github/modernize/.runtime/
+
+# Logs, temp & local env files
+*.log
+*.tmp
+*.bak
+.env
+.env.local
